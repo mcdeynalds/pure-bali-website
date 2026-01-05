@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Bali</title>
+
+    <!-- /link google icon/ -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <!-- /logo website/ -->
+    <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+
+    <!-- link css -->
+    <link rel="stylesheet" href="../css/umum.css" />
+    <link rel="stylesheet" href="../css/destinations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Header & Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- /Logo Website/ -->
+            <div class="navbar-logo">
+                <a href="../index.html" target="_parent"><img src="../assets/logo.png" alt="logo-bali"
+                        title="Click this logo to return to the main page"></a>
+            </div>
+
+            <!-- /Menu Navigasi Utama (dekstop)/ -->
+            <div class="navbar-items">
+                <ul>
+                    <li><a href="../index.html" accesskey="h">HOME</a></li>
+                    <li><a href="destinations.html">DESTINATIONS</a></li>
+                    <li><a href="../index.html#discovery">DISCOVERY</a></li>
+                    <li><a href="../html/feedback.html">FEEDBACK</a></li>
+                </ul>
+            </div>
+            <!-- /Icon hamburger menu untuk mobile/ -->
+            <span class="material-symbols-outlined" id="humberger">menu</span>
+        </nav>
+    </header>
+
+    <!-- /Navbar versi mobile/ -->
+    <div class="navbar-mobile">
+        <!-- /icon close untuk menutup menu mobile/ -->
+        <span class="material-symbols-outlined" id="close">close</span>
+        <ul>
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="destinations.html">DESTINATIONS</a></li>
+            <li><a href="../index.html#discovery">DISCOVERY</a></li>
+            <li><a href="../html/feedback.html">FEEDBACK</a></li>
+
+        </ul>
+    </div>
+    <!-- ------------------------------------------------------------------------  -->
+
+    <main>
+        <!-- ===== Header Destinasi ===== -->
+        <section class="sd-header">
+
+            <!-- Overlay untuk efek gelap/transparan di atas gambar -->
+            <div class="sd-overlay"></div>
+
+            <!-- Shadow putih/transparan di bawah header -->
+            <div class="bg-shadow"></div>
+
+            <!-- Judul utama header destinasi -->
+            <div class="sdh-title">
+                <span class="sdh-txs">ᬓᬸᬲᬦ᭄ ᬩᬮᬶ ᬤᬾᬮᬶᬯᬦ᭄</span> <br> Bali Awaits Your Journey
+            </div>
+        </section>
+
+        <!-- ===== Judul Top Destinations ===== -->
+        <section class="sd-tcontent">
+            <h3>TOP DESTINATIONS</h3>
+        </section>
+
+        <!-- ===== Daftar Destinasi & Pagination ===== -->
+        <section class="sd-content">
+            <!-- Daftar destinasi, isi konten di destinations.js -->
+            <div class="destinations-grid" id="destinationsList"></div>
+
+            <!-- Kontrol pagination (next/prev page) -->
+            <div class="pagination-controls">
+                <button id="prevPage"><span class="material-symbols-outlined">chevron_left</span></button>
+                <button id="nextPage"><span class="material-symbols-outlined">chevron_right</span></button>
+            </div>
+        </section>
+
+
+        <!-- ===== Modal Detail Destinasi ===== -->
+        <div id="destinationModal" class="modal hidden">
+            <div class="modal-content hidden">
+                <!-- Icon close modal -->
+                <span id="modalClose" class="material-symbols-outlined close-icon">close</span>
+                <img id="modalImage" class="modal-img" alt="gambar destinasi bali">
+                <h2 id="modalName"></h2>
+                <p id="modalLocation"></p>
+                <p id="modalDescription"></p>
+                <!-- Tombol untuk link detail destinasi yg akan di lempar ke API -->
+                <button id="modalDetailLink">Visit Destination</button>
+            </div>
+        </div>
+
+         <!-- ===== Testimoni Wisatawan ===== -->
+        <section class="sd-comentar">
+            <h3 class="testimonial-title">What Tourists Say <br> 
+                <span class="aksara-d">ᬤᬾᬮᬶᬯᬦ᭄</span>
+            </h3>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <!-- Setiap testimonial-card berisi komentar dan nama wisatawan -->
+                    <p class="testimonial-text">"A trip to Bali isn't complete without visiting Ubud — a serene blend of
+                        jungle, waterfalls, markets, and soulful vibes. Truly a little slice of heaven."</p>
+                    <div class="testimonial-author">- Frabsesca, Australia</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The Mount Batur Sunrise 4x4 Jeep Expedition is undoubtedly the
+                        adventure of a lifetime - there's no better Bali activities to experience the sunrise like a
+                        VIP!"</p>
+                    <div class="testimonial-author">- Nitesh, India</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"From beach hopping to the iconic Kecak Dance, our Uluwatu Tour blends
+                        beauty, culture, and unforgettable moments—all in one perfect day."</p>
+                    <div class="testimonial-author">- Liu Yifei, Tiongkok</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Culture & Trekking Experience is one of our best Bali tours that takes
+                        you off of the beaten path, perfect if you're looking to experience life like a Balinese local!"
+                    </p>
+                    <div class="testimonial-author">- Svetlana, Rusia</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Skip the crowds and explore Bali in style—visit hidden bays, snorkel,
+                        and swim with your own local guide."</p>
+                    <div class="testimonial-author">- Taylor, US</div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+  
+    <!-- /footer/ -->
+    <footer>
+        <h3 class="title">THE SPIRIT OF BALI UNLEASHED</h3>
+        <p>Copyright &copy; Dea Afrilia | ALL RIGHT RESERVED</p>
+    </footer>
+
+    <!-- /File JavaScript/ -->
+  <!-- /script umum : navbar, scroll, dan humberger/ -->
+    <script src="../js/script.js"></script>
+    <!-- /script khusus halaman destinations/ -->
+    <script src="../js/destinations.js"></script>
+
+
+</body>
+
+</html>

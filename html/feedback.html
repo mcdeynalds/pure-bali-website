@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Bali</title>
+
+    <!-- /link google icon/ -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <!-- /logo website/ -->
+    <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+
+    <!-- /link css/ -->
+    <link rel="stylesheet" href="../css/umum.css" />
+    <link rel="stylesheet" href="../css/feedback.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Header & Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- /Logo Website/ -->
+            <div class="navbar-logo">
+                <a href="../index.html" target="_parent"><img src="../assets/logo.png" alt="logo-bali"
+                        title="Click this logo to return to the main page"></a>
+            </div>
+
+            <!-- /Menu Navigasi Utama (dekstop)/ -->
+            <div class="navbar-items">
+                <ul>
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="destinations.html">DESTINATIONS</a></li>
+                    <li><a href="../index.html#discovery">DISCOVERY</a></li>
+                    <li><a href="feedback.html">FEEDBACK</a></li>
+                </ul>
+            </div>
+            <!-- /Icon hamburger menu untuk mobile/ -->
+            <span class="material-symbols-outlined" id="humberger">menu</span>
+        </nav>
+    </header>
+
+    <!-- /Navbar versi mobile/ -->
+    <div class="navbar-mobile">
+        <!-- /icon close untuk menutup menu mobile/ -->
+        <span class="material-symbols-outlined" id="close">close</span>
+        <ul>
+            <li><a href="../index.html" accesskey="h">HOME</a></li>
+            <li><a href="destinations.html">DESTINATIONS</a></li>
+            <li><a href="../index.html#discovery">DISCOVERY</a></li>
+            <li><a href="#">FEEDBACK</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- ===== Judul Section Feedback ===== -->
+        <div class="title-section">
+            <div class="text-content">
+                <!-- Judul utama halaman feedback -->
+                <h1 id="ts-feedback">Share Your Thoughts<br>With Us!</h1>
+                <!-- Deskripsi singkat -->
+                <p>Your feedback is valuable to help this website and Bali tourism grow better.</p>
+            </div>
+            <!-- Garis pembatas dekoratif -->
+            <div class="divider"></div>
+        </div>
+
+        <!-- ===== Kontainer Form Feedback ===== -->
+        <section class="feedback-container">
+            <div class="form-wrapper">
+
+                <!-- Dekorasi bulat kiri atas dan kanan bawah -->
+                <div class="decor-left"></div>
+                <div class="decor-right"></div>
+
+                <!-- Dekorasi container kiri (kosong, hanya untuk layout) -->
+                <div class="container-left"></div>
+
+                <!-- Formulir feedback -->
+                <div class="form-right">
+                    <form id="feedback-form">
+                        <legend id="judul">Fill in Your Details</legend>
+                        <!-- Input nama depan & belakang (dua kolom) -->
+                        <div class="form-group double">
+                            <div>
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" required placeholder="Your first name" />
+                            </div>
+                            <div>
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" required placeholder="Your last name" />
+                            </div>
+                        </div>
+
+                        <!-- Input email -->
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="Your email address" />
+                        </div>
+
+                        <!-- Input alamat -->
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" required placeholder="Your current address" />
+                        </div>
+
+                        <!-- Pilihan kecamatan (dropdown), akan diisi lewat JS -->
+                        <div class="form-group">
+                            <label for="district">District</label>
+                            <select id="district" name="district" required></select>
+                        </div>
+
+                        <!-- Pesan/komentar -->
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required
+                                placeholder="Share your experience or suggestion..."></textarea>
+                        </div>
+
+                        <!-- Tombol submit -->
+                        <button type="submit">SUBMIT</button>
+                    </form>
+                </div>
+
+                <!-- Dekorasi container kiri (kanan), hanya untuk layout -->
+                <div class="container-left"></div>
+            </div>
+
+            <!-- ===== Pesan Terima Kasih ===== -->
+            <div class="thank-you">
+                <h3>Thank You!</h3>
+                <p>Your feedback means a lot to us. It helps Bali grow as a sustainable, meaningful destination for
+                    everyone</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- /footer/ -->
+    <footer>
+        <h3 class="title">THE SPIRIT OF BALI UNLEASHED</h3>
+        <p>Copyright &copy; Dea Afrilia | ALL RIGHT RESERVED</p>
+    </footer>
+
+    <!-- /File JavaScript/ -->
+    <!-- /script umum : navbar, scroll, dan humberger/ -->
+    <script src="../js/script.js"></script>
+    <!-- /script khusus halaman home/ -->
+    <script src="../js/feedback.js"></script>
+</body>
+
+</html>

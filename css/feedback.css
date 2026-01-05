@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #3b2f2f;
+  line-height: 1.6;
+}
+
+.feedback-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.form-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* dekorasi bulat di dalam form */
+.decor-left {
+  position: absolute;
+  top: -50px;
+  left: -80px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, #f2e5d5 0%, #e2cbb5 80%);
+  opacity: 0.4;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.decor-right {
+  position: absolute;
+  bottom: -60px;
+  right: -80px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, #f3e3cc 0%, #d9bfa5 85%);
+  opacity: 0.4;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* ============================================== */
+
+/* garis coklat 2 di dalam form */
+.form-right {
+  position: relative;
+  z-index: 2;
+}
+
+.container-left {
+  background-color: var(--ctext);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* ===================================================== */
+
+/* judul yg di container coklat */
+.title-section {
+  text-align: center;
+  margin: 1rem auto;
+  background-color: var(--ctext);
+  padding: 20px;
+  border-radius: 12px;
+  width: 98%;
+}
+
+#ts-feedback {
+  margin-top: 40px;
+  font-size: 2.5rem;
+  color: var(--cbgw);
+}
+
+.title-section p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: var(--cbgw);
+}
+
+.divider {
+  height: 4px;
+  width: 80px;
+  background-color: #bfa27a;
+  margin: 1rem auto;
+  border-radius: 5px;
+}
+
+/* ============================================= */
+
+/* container form */
+.form-wrapper {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  background-color: #f3e3cc;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.form-right {
+  flex: 1;
+}
+
+/* ======================================== */
+
+/* legend */
+#judul {
+  font-weight: bolder;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #5c3b24;
+}
+
+/* ==================== */
+
+/* untuk pengisian nama depan dan belakang */
+.form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.double {
+  flex-direction: row;
+  gap: 1rem;
+}
+
+/* ============================================== */
+
+.form-group label {
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #cbb89c;
+  border-radius: 8px;
+  background-color: #fff;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+button {
+  background-color: #8c5d3f;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #744c34;
+}
+
+.thank-you {
+  text-align: center;
+  margin-top: 2rem;
+  background-color: #f1e3d3;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.thank-you h3 {
+  color: #5c3b24;
+  margin-bottom: 0.5rem;
+}

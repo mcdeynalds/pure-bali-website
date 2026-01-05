@@ -1,0 +1,293 @@
+/* ====== Umum ====== */
+main {
+  color: var(--ctext);
+  background-color: #fefefe;
+  line-height: 1.6;
+  padding: 2rem 1.5rem;
+}
+
+/* ====== Hero Section ====== */
+.culture-hero {
+  position: relative;
+  height: 70vh;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+  margin-bottom: 3rem;
+  background-size: cover;
+  background-position: center;
+  margin-top: -15px;
+}
+
+.culture-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.484);
+}
+
+.culture-hero {
+  background-image: url('../assets/d-culture.jpg');
+}
+
+.hero-title, .hero-subtitle {
+  position: relative;
+  z-index: 2;
+  margin-top: -20px;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ============================================================================= */
+/* atur tampilan bagian culture */
+.layout {
+  display: flex;
+  gap: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.culture-highlights {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 5px;
+}
+
+.culture-highlights h2 {
+  text-align: center;
+  margin-bottom: 32px;
+  font-size: 2.3rem;
+}
+
+.culture-highlights article {
+  margin-bottom: 32px;
+}
+
+.culture-highlights figure {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background: #e4e3e3;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.i-culture {
+  width: 250px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+figcaption {
+  flex: 1;
+}
+
+figcaption dl {
+  margin: 0;
+}
+
+figcaption dt {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #32341f;
+}
+
+figcaption dd {
+  margin-left: 0;
+  font-size: 1rem;
+  line-height: 1.6rem;
+  color: var(--ctext);
+  font-weight: 600;
+}
+
+/* ======================================================================== */
+
+/* Konten aside */
+.culture-aside {
+  flex: 1;
+  background: #e4e3e3;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  height: auto;
+}
+
+.culture-aside h3 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  color: #32341f;
+  border-left: 4px solid #32341f;
+  padding-left: 12px;
+}
+
+.culture-aside ul {
+  list-style: disc inside;
+  padding-left: 0;
+  color: var(--ctext);
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.culture-aside li+li {
+  margin-top: 10px;
+}
+
+/* =================================================================================================================== */
+/* atur tampilan bagian event */
+.title-event {
+  text-align: center;
+  font-size: 2.3rem;
+}
+
+.event-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+}
+
+.event-slide-container {
+  width: 100%;
+  max-width: 900px;
+  background: #f9f9f9;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.event-slide {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 30px;
+  background: #ffffff;
+  border: 5px solid var(--ctext);
+  border-radius: 16px;
+  width: 100%;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  background-color: #e4e3e3;
+}
+
+.event-slide img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.event-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 520px;
+}
+
+.event-text h3 {
+  font-size: 1.6rem;
+  margin-bottom: -20px;
+  color: #32341f;
+}
+
+.event-text p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--ctext);
+  font-weight: 600;
+}
+
+.dots-container {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.dots-container .dot {
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 6px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.dots-container .dot.active {
+  background-color: #333;
+}
+
+.material-symbols-outlined {
+  cursor: pointer;
+}
+
+/* =========================================================================================================  */
+/* atur tampilan tabel kalender */
+
+.calendar-section {
+  max-width: 1200px;
+  margin: 4rem auto 2rem;
+  padding: 30px;
+  background: #e4e3e3;
+  border-radius: 16px;
+}
+
+.calendar-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+  color: #32341f;
+}
+
+.calendar-wrapper {
+  overflow-x: auto;
+}
+
+.calendar-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.calendar-table thead {
+  background-color: var(--ctext);
+  color: white;
+}
+
+.calendar-table th,
+.calendar-table td {
+  padding: 16px;
+  text-align: left;
+}
+
+.calendar-table tbody tr:nth-child(even) {
+  background-color: #f4f4f4;
+}
+
+.calendar-table td {
+  color: #32341f;
+  font-weight: bold;
+}

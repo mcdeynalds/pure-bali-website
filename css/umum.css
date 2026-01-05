@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=East+Sea+Dokdo&family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nova+Oval&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --cbgw: #ffffff;
+  --ctext: #704d3a;
+  --cgreen: #5ba350;
+  --chover: #d3643c;
+  --cbtn: #d3643c;
+  --cbtnhover: #702c2c;
+  --overlay: rgba(0, 0, 0, 0.6);
+}
+
+/* ________________________________________________ */
+/*_____________________ BODY_____________________ */
+* {
+  font-family: 'poppins';
+  margin: 0;
+  padding: 0;
+}
+
+/* ________________________________________________ */
+/*_____________________ NAVIGASI_____________________ */
+
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  background: transparent;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+}
+
+header.scrolled {
+  background-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+header .navbar {
+  display: flex;
+  align-items: center;
+  padding: 0px 8px;
+}
+
+.navbar-logo img {
+  width: 180px;
+  margin-left: 150px;
+  display: block;
+}
+
+/* =================================================================== */
+.navbar-items {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 30px;
+  width: 100%;
+}
+
+.navbar-items ul {
+  list-style-type: none;
+  display: flex;
+}
+
+.navbar-items ul li {
+  font-size: medium;
+  margin-left: 20px;
+  font-weight: bold;
+  position: relative;
+  font-size: 1.3rem;
+}
+
+.navbar-items ul li a {
+  text-decoration: none;
+  color: var(--cbgw);
+  transition: color 0.3s ease;
+}
+
+.navbar-items ul li a:hover {
+  color: var(--chover);
+}
+
+header.scrolled .navbar-items ul li a {
+  color: var(--ctext);
+}
+
+header.scrolled .navbar-items ul li a:hover {
+  color: var(--chover);
+}
+
+.navbar .navbar-items a.active {
+  border-bottom: 4px solid var(--cbgw);
+}
+
+header.scrolled .navbar-items a.active {
+  color: var(--ctext);
+  border-bottom: 4px solid var(--ctext);
+}
+
+/* ______________________________________________________ */
+/*_____________________HUMBURGER MENU_____________________ */
+#humberger {
+  display: inline-block;
+  font-size: 4.5rem;
+  cursor: pointer;
+  color: var(--chover);
+}
+
+.navbar-mobile {
+  display: none;
+  position: relative;
+}
+
+#close {
+  position: absolute;
+  font-size: 3.5rem;
+  cursor: pointer;
+  color: var(--cbgw);
+  margin-top: 20px;
+  margin-left: 110px;
+  z-index: 2;
+}
+
+.navbar-mobile ul {
+  padding: 12px;
+  background-color: var(--ctext);
+  height: 100%;
+  z-index: 1;
+}
+
+.navbar-mobile ul li {
+  list-style: none;
+  padding: 12px;
+  line-height: 12rem;
+}
+
+.navbar-mobile ul li a {
+  text-decoration: none;
+  font-size: 3rem;
+  font-weight: bolder;
+  color: var(--cbgw);
+}
+
+.navbar-mobile ul li a:hover {
+  color: var(--chover);
+}
+
+/* ________________________________________________ */
+/*_____________________FOOTER_____________________ */
+
+footer {
+  background-color: var(--ctext);
+  color: var(--cbgw);
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 50px;
+}
+
+footer .title {
+  font-weight: bold;
+  margin: 5px 0;
+  font-family: "Nova Oval";
+  font-size: 40px;
+  color: #ffce63;
+}
+
+footer p {
+  font-size: normal;
+  margin-top: 10px;
+  color: var(--cbgw);
+}
